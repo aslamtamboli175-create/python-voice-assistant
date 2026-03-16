@@ -1,0 +1,6 @@
+SpeechRecognition
+pyttsx3
+opencv-python
+pyjokes
+psutil
+pyaudio
